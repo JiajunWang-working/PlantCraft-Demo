@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlantCraft · Agentic 4D Plant Datasets · 4D Botanical Garden</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap inner">
+    <span class="brand">PlantCraft<small>4D plant data generation and validation</small></span>
+    <nav class="nav" id="nav">
+      <a href="en.html">Exhibit</a>
+      <a href="#species">Plant collection</a>
+      <a href="#m1"><span class="dot" style="background:var(--m1)"></span>Module 1 · L-SYSTEM</a>
+      <a href="#m2"><span class="dot" style="background:var(--m2)"></span>Module 2 · PROCEDURAL</a>
+      <a href="#m3"><span class="dot" style="background:var(--m3)"></span>Module 3 · AGENT LOOP</a>
+      <a class="lang" href="research.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ================================================================== overview -->
+<section class="hero" id="overview">
+  <div class="garden-heading"><h1>PlantCraft <span>Agentic 4D plant datasets</span></h1><a href="#species">3D specimens ↘</a></div>
+  <div id="garden" aria-label="Comparative plant exhibits" role="region"></div>
+  <h2 class="subtitle">PP 8 · How does a plant become a 4D data sample?</h2>
+  <p class="lead">
+    <a href="#m1-seed-tabs">01 Constrained topology</a> determines branching and organ births.
+    <a href="#m2">02 Continuous growth</a> changes mesh geometry with the environment while preserving organ IDs.
+    In <a href="#m3-case-tabs">03 Agent repair</a>, a daisy passed structural checks but the vision-language model flagged small leaves.
+    Enlarging them introduced an intersection. A second repair passed both checks, with every decision logged.
+  </p>
+
+  <div class="pipeline">
+    <div class="pipe-box io">
+      <span class="num">Input</span>
+      <span class="name">Natural-language prompt</span>
+      <span class="what">species, structure, constraints</span>
+      <span class="out" id="pipe-prompt"></span>
+    </div>
+    <div class="pipe-arrow">→</div>
+    <a class="pipe-box mod" href="#m1" style="box-shadow: inset 0 3px 0 var(--m1)">
+      <span class="num">Module 01</span>
+      <span class="name">L-SYSTEM · topology</span>
+      <span class="what">prompt parsing → stochastic grammar → derivation → constrained topology search</span>
+      <span class="out">Output: organ graph with persistent organ IDs</span>
+    </a>
+    <div class="pipe-arrow">→</div>
+    <a class="pipe-box mod" href="#m2" style="box-shadow: inset 0 3px 0 var(--m2)">
+      <span class="num">Module 02</span>
+      <span class="name">PROCEDURAL · growth</span>
+      <span class="what">growth dynamics + light and gravity tropisms + fixed-topology meshes</span>
+      <span class="out">Output: per-frame meshes + organ IDs + growth_t + environment</span>
+    </a>
+    <div class="pipe-arrow">→</div>
+    <a class="pipe-box mod" href="#m3" style="box-shadow: inset 0 3px 0 var(--m3)">
+      <span class="num">Module 03</span>
+      <span class="name">AGENT LOOP · quality loop</span>
+      <span class="what">hard rules + key-frame review → diagnosis → repair → rerun</span>
+      <span class="out">Output: accepted samples + repair history</span>
+    </a>
+    <div class="pipe-arrow">→</div>
+    <div class="pipe-box io">
+      <span class="num">Output</span>
+      <span class="name">4D plant dataset</span>
+      <span class="what">seeds × growth parameters × environments</span>
+      <span class="out" id="pipe-dataset"></span>
+    </div>
+    <div class="pipe-feedback">Failed samples are not discarded: <b>parameter or environment faults</b> are re-simulated in module 02, <b>topology faults</b> are resampled in module 01</div>
+  </div>
+
+  <div class="tiles" id="hero-tiles"></div>
+</section>
+
+<!-- ================================================================== module 1 -->
+<section class="module species-showcase" id="species" aria-labelledby="species-title">
+  <div class="module-head">
+    <span class="module-tag">BOTANICAL COLLECTION · MULTI-SPECIES</span>
+    <h2 id="species-title">One pipeline. Five ways to grow.</h2>
+  </div>
+  <p class="task">Explore Chondrilla, daisy, cosmos, sunflower and cornflower. Switch between generated specimens,
+    play their growth, orbit the camera and track persistent organ IDs. Featured specimens are selected from
+    model-reviewed accepted samples, not a representative quality estimate; full cohort outcomes appear below.</p>
+  <div class="species-tabs" id="species-tabs" role="group" aria-label="Choose a species"></div>
+  <div class="botanical-stage">
+    <div class="botanical-canvas" id="species-canvas-wrap">
+      <img id="species-fallback" alt="Mature render of the selected plant" width="520" height="520">
+      <div id="species-canvases"></div>
+      <span class="botanical-caption">PROCEDURAL MESH · INTERACTIVE 4D</span>
+      <span class="botanical-hint">Drag to orbit · Scroll to zoom · Click an organ</span>
+    </div>
+    <div class="botanical-info">
+      <span class="botanical-index" id="species-index"></span>
+      <h3 id="species-name"></h3>
+      <p class="botanical-latin" id="species-latin"></p>
+      <p id="species-description"></p>
+      <div class="botanical-facts" id="species-facts"></div>
+      <div class="species-controls">
+        <button class="btn" id="species-play" type="button">▶ Play growth</button>
+        <button class="btn" id="species-mode" type="button" aria-pressed="false">Organ ID view</button>
+      </div>
+      <label class="species-timeline" for="species-time">Growth time <output id="species-time-label">1.00</output></label>
+      <input id="species-time" type="range" min="0" max="1000" value="1000">
+      <p class="small muted" id="species-selection" aria-live="polite"></p>
+      <p class="small muted" id="species-source"></p>
+      <p class="small" id="species-status" role="status"></p>
+    </div>
+  </div>
+  <div class="species-stages" id="species-stages" aria-label="Six growth stages"></div>
+  <div class="species-gallery" id="species-gallery" aria-label="Five-species collection"></div>
+  <div class="step">
+    <div class="step-head"><span class="step-num">QC</span><h3>Real model review, including the rejections</h3></div>
+    <p class="desc">Each fixed cohort is fully processed. Rejected samples are not pending jobs, nor replaced with
+      easier seeds. The original and proportion-adjusted trials are separate, with unchanged acceptance thresholds.</p>
+    <div class="table-wrap" id="species-results"></div>
+    <div class="note-box warn" id="species-review-note"></div>
+  </div>
+</section>
+
+<section class="module" id="m1">
+  <div class="module-head">
+    <span class="module-tag"><span class="dot" style="background:var(--m1)"></span>MODULE 01 · L-SYSTEM</span>
+    <h2>Generating the plant topology</h2>
+  </div>
+  <p class="task">Turn the prompt into a branching structure and a birth order for every organ, and give each organ a
+    permanent ID. The stochastic grammar deliberately produces illegal plants (several flowers on one peduncle, barren
+    peduncles, secondary branches, the wrong number of laterals); the constrained topology search throws such candidates
+    away whole and resamples the grammar — it never patches them.</p>
+  <div class="io-row">
+    <span><b>Input</b>natural-language prompt</span>
+    <span><b>Output</b>OrganGraph (topology tree + persistent IDs + birth rounds)</span>
+    <span><b>Code</b><code>plantcraft/grammar.py</code> · <code>constraints.py</code> · <code>organ_graph.py</code></span>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">1</span><h3>Prompt parsing: extracting structural constraints</h3></div>
+    <p class="desc">Rules (regular expressions) pull the species, number of main stems, number or range of lateral peduncles,
+      branch-angle range and maximum flowers per branch out of a Chinese or English prompt; anything not mentioned comes
+      from the species preset. Requests outside what the generator supports raise an error instead of being silently
+      ignored. No model is called at this step. The project's prompts are written in Chinese; translations are shown below them.</p>
+    <div class="card" id="m1-prompts"></div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">2</span><h3>Stochastic L-system grammar</h3></div>
+    <p class="desc">The alphabet follows the example in the project specification. Each round, <code>A</code> adds a node
+      to the main stem and, with probability p, a lateral peduncle primordium <code>B</code>; p is set from the number of
+      laterals the prompt asks for. Some of the productions of <code>B</code> deliberately create illegal or restricted
+      structures, which the search in the next step must reject.</p>
+    <div class="split">
+      <div class="card"><h4>Productions sampled here (demo prompt, seed 0)</h4><div class="rules" id="m1-rules"></div></div>
+      <div class="card"><h4>Symbols</h4><div class="sym-legend" id="m1-symbols"></div>
+        <p class="small muted" style="margin-top:12px" id="m1-grammar-note"></p></div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">3</span><h3>Constrained topology search: sample, reject, resample</h3></div>
+    <p class="desc">Each try redraws the node count and branching probability, derives the grammar, interprets the string
+      into an organ tree with a turtle, and checks every constraint. Below is the actual search: red entries were rejected
+      (red parts of the thumbnails are the offending peduncles or flowers), the green entry was accepted. Pick another seed
+      to see another search.</p>
+    <div class="tabs" id="m1-seed-tabs"></div>
+    <div class="split">
+      <div class="attempts" id="m1-attempts"></div>
+      <div class="card" id="m1-accepted"></div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">4</span><h3>Persistent organ IDs</h3></div>
+    <p class="desc">An ID depends only on the organ's path in the topology tree, not on growth parameters or the
+      environment: a repair that changes parameters but keeps the topology leaves every organ ID unchanged. This is the
+      anchor that module 2's cross-frame correspondence and module 3's repairs rely on.</p>
+    <div class="id-scheme">
+      <div class="card"><h4>Main stem</h4><div class="formula">ID = 0</div><div class="small muted">the root, unique</div></div>
+      <div class="card"><h4>Laterals and flowers</h4><div class="formula">child ID = parent ID × 10 + k</div>
+        <div class="small muted">k counts the children along the parent axis from base to tip: laterals 1/2/3, buds 11/21/31, terminal flower 4.</div></div>
+      <div class="card"><h4>Leaves</h4><div class="formula">ID = 1000000 + parent ID × 100 + j</div>
+        <div class="small muted">a separate range for leaves (not covered by the specification, added here), e.g. the third leaf of the stem is 1000003.</div></div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">5</span><h3>Search statistics (1,000 seeds)</h3></div>
+    <div class="tiles" id="m1-stat-tiles"></div>
+    <div class="grid-2">
+      <div class="card"><div id="m1-chart-rejections"></div></div>
+      <div class="card"><div id="m1-chart-attempts"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================== module 2 -->
+<section class="module" id="m2">
+  <div class="module-head">
+    <span class="module-tag"><span class="dot" style="background:var(--m2)"></span>MODULE 02 · PROCEDURAL</span>
+    <h2>Continuous growth</h2>
+  </div>
+  <p class="task">Drive the abstract organ graph into a 3D mesh that changes continuously over time: stems elongate,
+    laterals emerge, buds swell and flowers open as growth time advances, while phototropism and gravitropism bend the
+    organs. Each organ owns a mesh block whose connectivity never changes — only vertex positions move — so an organ has
+    the same instance ID and vertex flow in every frame. The geometry is a deterministic function of (organ graph,
+    parameters, environment, time); nothing is interpolated.</p>
+  <div class="io-row">
+    <span><b>Input</b>organ graph + growth parameters + environment</span>
+    <span><b>Output</b>per-frame 3D meshes + per-vertex/per-face organ IDs + growth_t + environment</span>
+    <span><b>Code</b><code>plantcraft/procedural/</code></span>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">1</span><h3>Interactive 4D viewer</h3></div>
+    <p class="desc">81 frames of the demo plant (default prompt, seed 0). Drag the time slider to watch it grow. Click any
+      organ: it stays highlighted at every point in time — that is the cross-frame correspondence. Switch to the organ-ID
+      view to give every organ its own fixed colour.</p>
+    <div class="viewer-wrap">
+      <div class="viewer-stage" id="viewer-stage">
+        <canvas id="viewer-canvas"></canvas>
+        <div class="viewer-labels" id="viewer-labels"></div>
+        <div class="viewer-hud" id="viewer-hud"></div>
+        <div class="viewer-hint">drag to rotate · scroll to zoom · click to select an organ</div>
+        <div class="viewer-fallback" id="viewer-fallback">This browser has no WebGL; the stage images and the video below show the same content.</div>
+      </div>
+      <div class="viewer-panel">
+        <div class="card">
+          <div class="time-row">
+            <button class="btn" id="viewer-play" type="button">▶ Play</button>
+            <input type="range" id="viewer-time" min="0" max="1000" value="1000" aria-label="growth time">
+          </div>
+          <div class="time-row" style="justify-content:space-between;margin-top:4px">
+            <span class="small muted">growth time</span><span class="time-readout" id="viewer-readout"></span>
+          </div>
+          <div class="stage-btns" id="viewer-stages"></div>
+        </div>
+        <div class="card">
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+            <div class="seg" id="viewer-mode"><button type="button" class="on" data-mode="0">Shaded</button><button type="button" data-mode="1">Organ IDs</button></div>
+            <label class="small"><input type="checkbox" id="viewer-labels-toggle" checked> ID labels</label>
+          </div>
+        </div>
+        <div class="card organ-card" id="viewer-organ"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">2</span><h3>Growth snapshots</h3></div>
+    <p class="desc">Top row shows the shaded plant. Bottom row shows organ IDs. Each organ keeps its colour and number across frames.</p>
+    <div class="stages" id="m2-stages"></div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">3</span><h3>Growth dynamics over time</h3></div>
+    <p class="desc">Every process is a smooth (C²) function of growth_t, so consecutive frames are continuous by
+      construction. Stem internodes elongate in the order the grammar created them; laterals emerge one after another
+      from growth_t ≈ 0.3; buds start swelling at 0.5; flowers open in turn after the flowering time. Internodes that have
+      not started to elongate exist at 3 % of their length inside the apical bud, and new organs fade in from 12 % of
+      their size, so the mesh topology never changes.</p>
+    <div class="card"><div id="m2-chart-curves"></div></div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">4</span><h3>Tropisms: phototropism and negative gravitropism</h3></div>
+    <p class="desc">Each axis integrates its direction along the arc length:
+      d ← normalize(d + Δs·[k<sub>light</sub>·(L − (L·d)d) + (k<sub>grav</sub> − κ<sub>sag</sub>)·(Z − (Z·d)d)]),
+      where L points to the light, Z points up and κ<sub>sag</sub> is the droop caused by the weight of the flower head.
+      Same plant, same parameters — only the light direction changes, or phototropism is switched off. Angles are measured
+      on the simulated skeleton (direction of the top 25 % of the mature main stem). The orange dot marks where the light comes from.</p>
+    <div class="variant-grid" id="m2-tropism"></div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">5</span><h3>Environment parameters</h3></div>
+    <p class="desc">The same plant simulated in different environments. Water affects overall size and leaf droop, weak
+      light makes internodes slightly longer, and gravity affects how far the peduncles sag (this plant has light flower
+      heads, so in low gravity the lateral tips rise by only about 0.5 cm). The dataset's environment grid is built from these parameters.</p>
+    <div class="variant-grid" id="m2-env"></div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">6</span><h3>Cross-frame correspondence: one mesh block per organ</h3></div>
+    <p class="desc">Each organ occupies a fixed block of vertices and faces; a frame only exports the organs born by then.
+      The table comes from the demo plant's acceptance report (checked on 181 frames).</p>
+    <div class="card scroll-x" id="m2-organs"></div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">7</span><h3>4D Growth Simulation Video (T2 demo)</h3></div>
+    <p class="desc">The video shows plant appearance, light direction and organ IDs in sync.</p>
+    <video id="m2-video" controls preload="metadata" playsinline></video>
+  </div>
+</section>
+
+<!-- ================================================================== module 3 -->
+<section class="module" id="m3">
+  <div class="module-head">
+    <span class="module-tag"><span class="dot" style="background:var(--m3)"></span>MODULE 03 · AGENT LOOP</span>
+    <h2>Validate, repair, scale</h2>
+  </div>
+  <p class="task">Every sample goes through two quality gates: programmatic hard rules, then a visual review of rendered
+    key frames. A failed sample is not thrown away: the loop locates the cause (grammar, parameters or environment),
+    adjusts it and reruns from the module that cause belongs to — generate → validate → repair → regenerate.</p>
+  <div class="io-row">
+    <span><b>Input</b>4D mesh sequence</span>
+    <span><b>Output</b>accepted samples + QC report + repair history</span>
+    <span><b>Code</b><code>plantcraft/validator/</code> · <code>vlm_reviewer/</code> · <code>agent_loop/</code></span>
+  </div>
+  <div class="note-box warn"><b>All results below come from completed real API trials.</b>
+    Reviews, LLM repair plans and rejection outcomes are read directly from archived logs and accepted sample metadata.
+    No offline mock scores or repair examples are included. Re-rendering and browsing do not call the model again.</div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">1</span><h3>The loop as a state machine</h3></div>
+    <div class="card"><svg class="fsm" id="m3-fsm" viewBox="0 0 1000 250" role="img" aria-label="agent loop state machine"></svg></div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">2</span><h3>Gate 1: hard rules</h3></div>
+    <p class="desc">Checked on a dense 26-frame sequence (frames 0.04 apart, close enough to catch collisions that happen
+      between key frames). Collisions are tested on capsule proxies that cover the full width of leaves and petals; organs
+      touch where they attach, so contact inside a clearance radius around the joint does not count. The numbers under
+      each category come from the first archived API specimen (Chondrilla), not the module 2 demo plant.</p>
+    <div class="rule-cats" id="m3-rules"></div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">3</span><h3>Gate 2: real API key-frame review</h3></div>
+    <p class="desc">The real VLM reviewed: 6 key frames × 2 views (camera fixed over the whole
+      sequence). It scores structure, growth coherence and visual realism from 0 to 10; all three must reach 6 to pass, and
+      it reports issue codes for the repair step. Pass or fail is decided locally from the scores and the threshold — a
+      model saying "pass" is never taken at its word.</p>
+    <div class="tabs" id="m3-review-tabs"></div>
+    <div class="split">
+      <div class="card"><div class="review-grid" id="m3-review-grid"></div></div>
+      <div class="card" id="m3-review-result"></div>
+    </div>
+    <details>
+      <summary>Data provenance and archived API results</summary>
+      <div id="m3-request"></div>
+    </details>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">4</span><h3>Repair: find the cause → adjust → rerun from the right module</h3></div>
+    <p class="desc">These are archived real API repair attempts, not a rerun with a mock reviewer.
+      Cases include successful repairs and exhausted-budget rejections. Each attempt shows hard-rule outcomes,
+      model scores and rationale when reviewed, plus the actual planner, actions and parameter changes.</p>
+    <div class="tabs" id="m3-case-tabs"></div>
+    <div id="m3-case"></div>
+  </div>
+
+  <div class="step">
+    <div class="step-head"><span class="step-num">5</span><h3>Completed real API trial statistics</h3></div>
+    <p class="desc" id="m3-qc-desc"></p>
+    <div class="qc-tiles" id="m3-qc-tiles"></div>
+    <div class="grid-2">
+      <div class="card"><div id="m3-chart-codes"></div></div>
+      <div class="card"><div id="m3-chart-repairs"></div><div style="height:12px"></div><div id="m3-chart-causes"></div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>PlantCraft · page data generated <span id="generated"></span> · rebuild with <code>source env.sh &amp;&amp; python scripts/build_site.py</code></p>
+    <p>Plan and progress (in Chinese): <code>docs/完成方案.md</code> · <code>docs/任务进度.md</code> · <a href="research.html" hreflang="zh-CN">中文版页面</a></p>
+  </div>
+</footer>
+
+<script src="assets/data/site-data.js?v=real-api-20261118"></script>
+<script src="assets/js/garden.js"></script>
+<script src="assets/data/plant-demo.js"></script>
+<script src="assets/js/charts.js"></script>
+<script src="assets/js/viewer.js"></script>
+<script src="assets/js/app.js?v=real-api-20261118"></script>
+<script src="assets/js/research-species.js"></script>
+</body>
+</html>

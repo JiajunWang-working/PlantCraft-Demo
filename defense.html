@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071f1b">
+  <title>PlantCraft · 让数据像植物一样生长</title>
+  <link rel="stylesheet" href="assets/css/exhibit.css">
+  <link rel="stylesheet" href="assets/css/defense.css">
+</head>
+<body class="screening">
+  <main id="projection" tabindex="-1">
+    <video id="meadow" playsinline muted preload="auto" aria-label="九区花海 · 12 秒" src="assets/video/PlantCraft-Ensemble-forward-4s-Meadow.mp4"></video>
+    <video id="growth" playsinline muted preload="auto" hidden aria-label="神经生长 · 24 秒" src="assets/video/PlantCraft-Neural-Growth.mp4"></video>
+    <section id="overture">
+      <div class="imprint">深度学习课程作品 <span>PP 08</span></div>
+      <h1>PlantCraft</h1>
+      <p lang="en">Growing Data for AI</p>
+      <p>让数据像植物一样生长</p>
+      <button id="start">开始放映</button>
+    </section>
+    <p id="notice" role="status" hidden>短片无法播放，请完整解压后重试。仍可按 → 继续。</p>
+    <p id="screen-hint" role="status" hidden>浏览器未允许网页全屏，可按 F11 或使用浏览器的全屏菜单。</p>
+    <noscript>请启用 JavaScript 后重新打开答辩页。</noscript>
+  </main>
+  <footer>
+    <nav id="chapters-bar" aria-label="跳转至指定幕"></nav>
+    <div id="cue" aria-live="polite" aria-atomic="true"><span id="ordinal"></span><strong id="caption"></strong><span id="timing"></span></div>
+    <div id="film-controls">
+      <button id="play-film" aria-label="播放"></button>
+      <input id="seek" type="range" min="0" step="0.1" value="0" aria-label="影片进度">
+      <output id="elapsed" for="seek"></output>
+    </div>
+    <div class="turns">
+      <button id="before" title="上一幕（←）" aria-label="上一幕"></button>
+      <button id="after" title="下一幕（→）" aria-label="下一幕"></button>
+      <button id="fullscreen" aria-label="全屏"></button>
+    </div>
+  </footer>
+  <script src="assets/js/defense.js"></script>
+</body>
+</html>

@@ -1,0 +1,3235 @@
+{
+  "backend": "api",
+  "hard": {
+    "categories": {
+      "topology": true,
+      "temporal": true,
+      "correspondence": true,
+      "geometry": true,
+      "tropism": true
+    },
+    "metrics": {
+      "branch_angle_max_deg": 27.200945,
+      "branch_angle_min_deg": 25.0,
+      "continuity_frame_pairs": 25,
+      "max_birth_size": 0.01686,
+      "max_penetration_m": 0.0,
+      "max_vertex_speed": 2.035622,
+      "min_face_area_mm2": 8.5e-05,
+      "min_z_m": -0.001395,
+      "n_colliding_pairs": 0,
+      "n_degenerate_faces": 0,
+      "n_frames": 26,
+      "n_organs": 18,
+      "n_premature_flowers": 0,
+      "tropism_lean_from_vertical_deg": 10.711739,
+      "tropism_lean_towards_light": 0.999877,
+      "tropism_light_angle_apical_deg": 17.290332,
+      "tropism_light_angle_chord_deg": 21.181193,
+      "tropism_light_zenith_deg": 28.0
+    },
+    "key": "chondrilla-0000000000"
+  },
+  "reviewer": {
+    "panels": [
+      {
+        "species": "chondrilla",
+        "name": "粉苞菊",
+        "name_en": "Chondrilla",
+        "key": "chondrilla-0000000000",
+        "profile": "legacy",
+        "images": [
+          {
+            "frame": 0,
+            "view": 0,
+            "growth_t": 0.0,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_chondrilla_0_0.webp"
+          },
+          {
+            "frame": 0,
+            "view": 1,
+            "growth_t": 0.0,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_chondrilla_0_1.webp"
+          },
+          {
+            "frame": 1,
+            "view": 0,
+            "growth_t": 0.2,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_chondrilla_1_0.webp"
+          },
+          {
+            "frame": 1,
+            "view": 1,
+            "growth_t": 0.2,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_chondrilla_1_1.webp"
+          },
+          {
+            "frame": 2,
+            "view": 0,
+            "growth_t": 0.4,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_chondrilla_2_0.webp"
+          },
+          {
+            "frame": 2,
+            "view": 1,
+            "growth_t": 0.4,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_chondrilla_2_1.webp"
+          },
+          {
+            "frame": 3,
+            "view": 0,
+            "growth_t": 0.6,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_chondrilla_3_0.webp"
+          },
+          {
+            "frame": 3,
+            "view": 1,
+            "growth_t": 0.6,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_chondrilla_3_1.webp"
+          },
+          {
+            "frame": 4,
+            "view": 0,
+            "growth_t": 0.8,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_chondrilla_4_0.webp"
+          },
+          {
+            "frame": 4,
+            "view": 1,
+            "growth_t": 0.8,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_chondrilla_4_1.webp"
+          },
+          {
+            "frame": 5,
+            "view": 0,
+            "growth_t": 1.0,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_chondrilla_5_0.webp"
+          },
+          {
+            "frame": 5,
+            "view": 1,
+            "growth_t": 1.0,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_chondrilla_5_1.webp"
+          }
+        ],
+        "review": {
+          "backend": "api:gpt-6.1-terra",
+          "passed": true,
+          "unavailable": false,
+          "threshold": 6.0,
+          "scores": {
+            "structure": 9.0,
+            "coherence": 10.0,
+            "realism": 9.0
+          },
+          "codes": [],
+          "issues": [],
+          "rationale": "The sequence shows a plausible slender, sparsely leaved Chondrilla habit. The main stem elongates gradually, lateral flower stalks emerge before buds swell, and the small yellow ligulate heads open only at the flowering stage. Branches remain airy and appropriately angled, the flower heads are held upright, and the plant stays coherent and standing through maturity. The final frame is largely unchanged from flowering and does not show a noticeable lightward lean, but this is not a significant botanical defect.",
+          "measurements": {}
+        }
+      },
+      {
+        "species": "daisy",
+        "name": "雏菊",
+        "name_en": "Daisy",
+        "key": "daisy-0628332933",
+        "profile": "legacy",
+        "images": [
+          {
+            "frame": 0,
+            "view": 0,
+            "growth_t": 0.0,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_daisy_0_0.webp"
+          },
+          {
+            "frame": 0,
+            "view": 1,
+            "growth_t": 0.0,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_daisy_0_1.webp"
+          },
+          {
+            "frame": 1,
+            "view": 0,
+            "growth_t": 0.2,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_daisy_1_0.webp"
+          },
+          {
+            "frame": 1,
+            "view": 1,
+            "growth_t": 0.2,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_daisy_1_1.webp"
+          },
+          {
+            "frame": 2,
+            "view": 0,
+            "growth_t": 0.4,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_daisy_2_0.webp"
+          },
+          {
+            "frame": 2,
+            "view": 1,
+            "growth_t": 0.4,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_daisy_2_1.webp"
+          },
+          {
+            "frame": 3,
+            "view": 0,
+            "growth_t": 0.6,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_daisy_3_0.webp"
+          },
+          {
+            "frame": 3,
+            "view": 1,
+            "growth_t": 0.6,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_daisy_3_1.webp"
+          },
+          {
+            "frame": 4,
+            "view": 0,
+            "growth_t": 0.8,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_daisy_4_0.webp"
+          },
+          {
+            "frame": 4,
+            "view": 1,
+            "growth_t": 0.8,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_daisy_4_1.webp"
+          },
+          {
+            "frame": 5,
+            "view": 0,
+            "growth_t": 1.0,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_daisy_5_0.webp"
+          },
+          {
+            "frame": 5,
+            "view": 1,
+            "growth_t": 1.0,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_daisy_5_1.webp"
+          }
+        ],
+        "review": {
+          "backend": "api:gpt-6.1-terra",
+          "passed": true,
+          "unavailable": false,
+          "threshold": 6.0,
+          "scores": {
+            "structure": 6.0,
+            "coherence": 8.0,
+            "realism": 6.0
+          },
+          "codes": [
+            "HABIT_SPINDLY",
+            "LEAVES_TOO_SMALL"
+          ],
+          "issues": [
+            {
+              "code": "HABIT_SPINDLY",
+              "criterion": "structure",
+              "message": "The plant is unusually tall and thin for Bellis perennis, with a long bare main stem and widely spaced branches.",
+              "penalty": 2.0,
+              "frames": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "code": "LEAVES_TOO_SMALL",
+              "criterion": "structure",
+              "message": "Foliage is sparse and undersized; the plant lacks the fuller leafy appearance expected even for the specified branched form.",
+              "penalty": 2.0,
+              "frames": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "rationale": "Development is largely continuous: the main stem elongates, laterals appear, buds swell, and flowers open only at the final stage. The mature flowers have recognizable white rays and yellow discs and are held mostly upright. However, the architecture is too spindly and sparsely foliated for this small, low-growing species, and it does not strongly resemble the expected spoon-leaved habit. The plant remains upright without excessive leaning or flower drooping, and no major growth regression or structural jump is visible.",
+          "measurements": {}
+        }
+      },
+      {
+        "species": "cosmos",
+        "name": "波斯菊",
+        "name_en": "Cosmos",
+        "key": "cosmos-0000000000",
+        "profile": "legacy",
+        "images": [
+          {
+            "frame": 0,
+            "view": 0,
+            "growth_t": 0.0,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_cosmos_0_0.webp"
+          },
+          {
+            "frame": 0,
+            "view": 1,
+            "growth_t": 0.0,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_cosmos_0_1.webp"
+          },
+          {
+            "frame": 1,
+            "view": 0,
+            "growth_t": 0.2,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_cosmos_1_0.webp"
+          },
+          {
+            "frame": 1,
+            "view": 1,
+            "growth_t": 0.2,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_cosmos_1_1.webp"
+          },
+          {
+            "frame": 2,
+            "view": 0,
+            "growth_t": 0.4,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_cosmos_2_0.webp"
+          },
+          {
+            "frame": 2,
+            "view": 1,
+            "growth_t": 0.4,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_cosmos_2_1.webp"
+          },
+          {
+            "frame": 3,
+            "view": 0,
+            "growth_t": 0.6,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_cosmos_3_0.webp"
+          },
+          {
+            "frame": 3,
+            "view": 1,
+            "growth_t": 0.6,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_cosmos_3_1.webp"
+          },
+          {
+            "frame": 4,
+            "view": 0,
+            "growth_t": 0.8,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_cosmos_4_0.webp"
+          },
+          {
+            "frame": 4,
+            "view": 1,
+            "growth_t": 0.8,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_cosmos_4_1.webp"
+          },
+          {
+            "frame": 5,
+            "view": 0,
+            "growth_t": 1.0,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_cosmos_5_0.webp"
+          },
+          {
+            "frame": 5,
+            "view": 1,
+            "growth_t": 1.0,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_cosmos_5_1.webp"
+          }
+        ],
+        "review": {
+          "backend": "api:gpt-6.1-terra",
+          "passed": true,
+          "unavailable": false,
+          "threshold": 6.0,
+          "scores": {
+            "structure": 7.0,
+            "coherence": 9.0,
+            "realism": 8.0
+          },
+          "codes": [
+            "HABIT_SPINDLY",
+            "LEAVES_TOO_SMALL"
+          ],
+          "issues": [
+            {
+              "code": "LEAVES_TOO_SMALL",
+              "criterion": "structure",
+              "message": "Foliage is extremely sparse and nearly absent relative to the tall stem and multiple branches; Cosmos bipinnatus should show more fine, thread-like leaves along the plant.",
+              "penalty": 2.0,
+              "frames": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "code": "HABIT_SPINDLY",
+              "criterion": "realism",
+              "message": "The plant is unusually bare and thin for a mature Cosmos, with long exposed internodes and very little foliage supporting the flowering branches.",
+              "penalty": 2.0,
+              "frames": [
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "rationale": "The sequence develops in the expected order: the stem elongates, laterals emerge, buds swell, and flowers open only in the later frames. Existing branches and flower heads remain coherent across views without visible regression or abrupt structural shifts. The upright, lightly branched habit and elevated flower heads are broadly plausible, but the mature plant lacks enough characteristic fine foliage and consequently reads more spindly than a typical Cosmos bipinnatus. Flower size, flowering timing, and posture are otherwise acceptable.",
+          "measurements": {}
+        }
+      },
+      {
+        "species": "sunflower",
+        "name": "向日葵",
+        "name_en": "Sunflower",
+        "key": "sunflower-0000000000",
+        "profile": "legacy",
+        "images": [
+          {
+            "frame": 0,
+            "view": 0,
+            "growth_t": 0.0,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_sunflower_0_0.webp"
+          },
+          {
+            "frame": 0,
+            "view": 1,
+            "growth_t": 0.0,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_sunflower_0_1.webp"
+          },
+          {
+            "frame": 1,
+            "view": 0,
+            "growth_t": 0.2,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_sunflower_1_0.webp"
+          },
+          {
+            "frame": 1,
+            "view": 1,
+            "growth_t": 0.2,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_sunflower_1_1.webp"
+          },
+          {
+            "frame": 2,
+            "view": 0,
+            "growth_t": 0.4,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_sunflower_2_0.webp"
+          },
+          {
+            "frame": 2,
+            "view": 1,
+            "growth_t": 0.4,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_sunflower_2_1.webp"
+          },
+          {
+            "frame": 3,
+            "view": 0,
+            "growth_t": 0.6,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_sunflower_3_0.webp"
+          },
+          {
+            "frame": 3,
+            "view": 1,
+            "growth_t": 0.6,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_sunflower_3_1.webp"
+          },
+          {
+            "frame": 4,
+            "view": 0,
+            "growth_t": 0.8,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_sunflower_4_0.webp"
+          },
+          {
+            "frame": 4,
+            "view": 1,
+            "growth_t": 0.8,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_sunflower_4_1.webp"
+          },
+          {
+            "frame": 5,
+            "view": 0,
+            "growth_t": 1.0,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_sunflower_5_0.webp"
+          },
+          {
+            "frame": 5,
+            "view": 1,
+            "growth_t": 1.0,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_sunflower_5_1.webp"
+          }
+        ],
+        "review": {
+          "backend": "api:gpt-6.1-terra",
+          "passed": true,
+          "unavailable": false,
+          "threshold": 6.0,
+          "scores": {
+            "structure": 6.0,
+            "coherence": 8.0,
+            "realism": 6.0
+          },
+          "codes": [
+            "FLOWERS_TOO_SMALL",
+            "HABIT_SPINDLY",
+            "LEAVES_TOO_SMALL"
+          ],
+          "issues": [
+            {
+              "code": "HABIT_SPINDLY",
+              "criterion": "structure",
+              "message": "The mature plant has an implausibly thin, tall main stem for a robust branched sunflower.",
+              "penalty": 2.0,
+              "frames": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "code": "LEAVES_TOO_SMALL",
+              "criterion": "structure",
+              "message": "Foliage is sparse and narrow, rather than forming the large, broad leaves expected for Helianthus annuus.",
+              "penalty": 2.0,
+              "frames": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "code": "FLOWERS_TOO_SMALL",
+              "criterion": "structure",
+              "message": "The terminal and side flower heads remain small relative to the plant, especially the terminal head expected to be very large.",
+              "penalty": 2.0,
+              "frames": [
+                5
+              ]
+            }
+          ],
+          "rationale": "The sequence follows the requested developmental order: a seedling and closed bud, stem elongation, lateral emergence, bud development, and flowering only at the final frame. Existing organs remain broadly consistent across views and frames, with no clear regression or abrupt structural jump. However, the mature architecture is too slender and sparsely foliated for a robust sunflower, and the flower heads do not reach the very large terminal-head proportions expected for this species. The plant remains generally upright and the heads are held up rather than drooping.",
+          "measurements": {}
+        }
+      },
+      {
+        "species": "cornflower",
+        "name": "矢车菊",
+        "name_en": "Cornflower",
+        "key": "cornflower-0000000000",
+        "profile": "legacy",
+        "images": [
+          {
+            "frame": 0,
+            "view": 0,
+            "growth_t": 0.0,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_cornflower_0_0.webp"
+          },
+          {
+            "frame": 0,
+            "view": 1,
+            "growth_t": 0.0,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_cornflower_0_1.webp"
+          },
+          {
+            "frame": 1,
+            "view": 0,
+            "growth_t": 0.2,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_cornflower_1_0.webp"
+          },
+          {
+            "frame": 1,
+            "view": 1,
+            "growth_t": 0.2,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_cornflower_1_1.webp"
+          },
+          {
+            "frame": 2,
+            "view": 0,
+            "growth_t": 0.4,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_cornflower_2_0.webp"
+          },
+          {
+            "frame": 2,
+            "view": 1,
+            "growth_t": 0.4,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_cornflower_2_1.webp"
+          },
+          {
+            "frame": 3,
+            "view": 0,
+            "growth_t": 0.6,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_cornflower_3_0.webp"
+          },
+          {
+            "frame": 3,
+            "view": 1,
+            "growth_t": 0.6,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_cornflower_3_1.webp"
+          },
+          {
+            "frame": 4,
+            "view": 0,
+            "growth_t": 0.8,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_cornflower_4_0.webp"
+          },
+          {
+            "frame": 4,
+            "view": 1,
+            "growth_t": 0.8,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_cornflower_4_1.webp"
+          },
+          {
+            "frame": 5,
+            "view": 0,
+            "growth_t": 1.0,
+            "azimuth": 35.0,
+            "src": "assets/img/m3_api_cornflower_5_0.webp"
+          },
+          {
+            "frame": 5,
+            "view": 1,
+            "growth_t": 1.0,
+            "azimuth": 125.0,
+            "src": "assets/img/m3_api_cornflower_5_1.webp"
+          }
+        ],
+        "review": {
+          "backend": "api:gpt-6.1-terra",
+          "passed": true,
+          "unavailable": false,
+          "threshold": 6.0,
+          "scores": {
+            "structure": 6.0,
+            "coherence": 9.0,
+            "realism": 7.0
+          },
+          "codes": [
+            "HABIT_SPINDLY",
+            "LEAVES_TOO_SMALL"
+          ],
+          "issues": [
+            {
+              "code": "HABIT_SPINDLY",
+              "criterion": "structure",
+              "message": "The mature plant is excessively thin and sparsely built relative to its height, with very little supporting branching or foliage.",
+              "penalty": 2.0,
+              "frames": [
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "code": "LEAVES_TOO_SMALL",
+              "criterion": "structure",
+              "message": "Foliage is almost absent and the leaves are too tiny to convey the narrow grey-green leaves expected for Centaurea cyanus.",
+              "penalty": 2.0,
+              "frames": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "rationale": "The sequence follows the intended order: a closed early bud, stem elongation, lateral emergence, bud swelling, and flowering by frame 4, with no visible regression or implausible structural jumps. The plant has a plausible upright branched annual habit and the flower heads are readable and appropriately distributed, though the architecture is unusually spindly and the foliage is markedly underdeveloped. The final lean is modest and compatible with the expected mature posture.",
+          "measurements": {}
+        }
+      }
+    ]
+  },
+  "cases": [
+    {
+      "key": "chondrilla-0000000000",
+      "species": "chondrilla",
+      "profile": "legacy",
+      "status": "repaired",
+      "n_repairs": 5,
+      "reject_reason": "",
+      "attempts": [
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": true,
+          "review_passed": true
+        }
+      ],
+      "reviews": [
+        {
+          "attempt": 5,
+          "review": {
+            "backend": "api:gpt-6.1-terra",
+            "passed": true,
+            "unavailable": false,
+            "threshold": 6.0,
+            "scores": {
+              "structure": 9.0,
+              "coherence": 10.0,
+              "realism": 9.0
+            },
+            "codes": [],
+            "issues": [],
+            "rationale": "The sequence shows a plausible slender, sparsely leaved Chondrilla habit. The main stem elongates gradually, lateral flower stalks emerge before buds swell, and the small yellow ligulate heads open only at the flowering stage. Branches remain airy and appropriately angled, the flower heads are held upright, and the plant stays coherent and standing through maturity. The final frame is largely unchanged from flowering and does not show a noticeable lightward lean, but this is not a significant botanical defect.",
+            "measurements": {}
+          }
+        }
+      ],
+      "repair_history": [
+        {
+          "attempt": 0,
+          "findings": [
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                5
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 16,
+              "value": 0.3520179195546088,
+              "limit": 0.8
+            },
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                11
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 17,
+              "value": 0.5135102917425068,
+              "limit": 0.8
+            },
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                21
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 17,
+              "value": 0.415538117902592,
+              "limit": 0.8
+            },
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                31
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 18,
+              "value": 0.5787620359799514,
+              "limit": 0.8
+            },
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                41
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 18,
+              "value": 0.48070511553985174,
+              "limit": 0.8
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "flowering_time",
+                "value": 0.84
+              }
+            ],
+            "rationale": "All failures are premature flower openings: flowering currently begins at 0.58, only shortly after swelling onset at 0.52, while bud swelling remains below the required 0.8 threshold. Delaying flowering to the maximum allowed value gives buds time to mature without changing topology, branch constraints, or the environment.",
+            "addressed": [
+              "FLOWER_OPENS_IMMATURE"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.flowering_time": [
+              0.58,
+              0.84
+            ]
+          }
+        },
+        {
+          "attempt": 1,
+          "findings": [
+            {
+              "code": "FLOWER_NOT_OPEN_AT_MATURITY",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flowers are not open in the mature frame",
+              "organ_ids": [
+                21,
+                31,
+                41
+              ],
+              "organ_types": [
+                "flower",
+                "flower",
+                "flower"
+              ],
+              "frame": 25,
+              "value": 0.5545285544645462,
+              "limit": 0.95
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "flowering_time",
+                "value": 0.56
+              }
+            ],
+            "rationale": "The topology and environment do not explain the shared temporal failure. Flowering is delayed to the maximum allowed time of 0.84, so flowers remain only partially open at the mature frame. Moving flowering onset to the minimum allowed value gives all lateral flowers enough time to reach the required open state while preserving the branch and flower-count constraints.",
+            "addressed": [
+              "FLOWER_NOT_OPEN_AT_MATURITY"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.flowering_time": [
+              0.84,
+              0.56
+            ]
+          }
+        },
+        {
+          "attempt": 2,
+          "findings": [
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                5
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 16,
+              "value": 0.3520179195546088,
+              "limit": 0.8
+            },
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                11
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 16,
+              "value": 0.26247288224504817,
+              "limit": 0.8
+            },
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                21
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 17,
+              "value": 0.415538117902592,
+              "limit": 0.8
+            },
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                31
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 17,
+              "value": 0.3212597727659928,
+              "limit": 0.8
+            },
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                41
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 18,
+              "value": 0.48070511553985174,
+              "limit": 0.8
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "flowering_time",
+                "value": 0.84
+              }
+            ],
+            "rationale": "All failures are premature flower openings caused by the flowering time being almost coincident with swell onset (0.56 versus 0.52). Delaying flowering to the allowed maximum gives every bud sufficient time to swell past the 0.8 maturity threshold without changing topology, branch geometry, flower count, or the environment.",
+            "addressed": [
+              "FLOWER_OPENS_IMMATURE"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.flowering_time": [
+              0.56,
+              0.84
+            ]
+          }
+        },
+        {
+          "attempt": 3,
+          "findings": [
+            {
+              "code": "FLOWER_NOT_OPEN_AT_MATURITY",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flowers are not open in the mature frame",
+              "organ_ids": [
+                21,
+                31,
+                41
+              ],
+              "organ_types": [
+                "flower",
+                "flower",
+                "flower"
+              ],
+              "frame": 25,
+              "value": 0.5545285544645462,
+              "limit": 0.95
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "flowering_time",
+                "value": 0.56
+              }
+            ],
+            "rationale": "The topology and environment do not explain the shared temporal failure. flowering_time is currently at its maximum, so flowers begin opening too late to reach the required mature-frame openness of 0.95. Moving flowering onset to the minimum allowed value provides the maximum opening duration while preserving all topology, branch-angle, flower-count, and species constraints.",
+            "addressed": [
+              "FLOWER_NOT_OPEN_AT_MATURITY"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.flowering_time": [
+              0.84,
+              0.56
+            ]
+          }
+        },
+        {
+          "attempt": 4,
+          "findings": [
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                5
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 16,
+              "value": 0.3520179195546088,
+              "limit": 0.8
+            },
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                11
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 16,
+              "value": 0.26247288224504817,
+              "limit": 0.8
+            },
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                21
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 17,
+              "value": 0.415538117902592,
+              "limit": 0.8
+            },
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                31
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 17,
+              "value": 0.3212597727659928,
+              "limit": 0.8
+            },
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                41
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 18,
+              "value": 0.48070511553985174,
+              "limit": 0.8
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "swell_rate",
+                "value": 16.0
+              }
+            ],
+            "rationale": "All failures are premature openings while flowering_time is already at its minimum, so delaying flowering would worsen the required opening progression. The shared low bud-swelling values indicate insufficient swell kinetics; increasing swell_rate to its allowed maximum gives every bud time to exceed the 0.8 maturity threshold before opening without changing topology, branch angles, flower counts, or the environment.",
+            "addressed": [
+              "FLOWER_OPENS_IMMATURE"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.swell_rate": [
+              3.5,
+              16.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "daisy-0736481437",
+      "species": "daisy",
+      "profile": "proportions-v1",
+      "status": "repaired",
+      "n_repairs": 2,
+      "reject_reason": "",
+      "attempts": [
+        {
+          "hard_passed": true,
+          "review_passed": false
+        },
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": true,
+          "review_passed": true
+        }
+      ],
+      "reviews": [
+        {
+          "attempt": 0,
+          "review": {
+            "backend": "api:gpt-6.1-terra",
+            "passed": false,
+            "unavailable": false,
+            "threshold": 6.0,
+            "scores": {
+              "structure": 5.0,
+              "coherence": 8.0,
+              "realism": 4.0
+            },
+            "codes": [
+              "HABIT_SPINDLY",
+              "LEAVES_TOO_SMALL"
+            ],
+            "issues": [
+              {
+                "code": "HABIT_SPINDLY",
+                "criterion": "structure",
+                "message": "The plant is implausibly tall and thin for Bellis perennis, with a long bare-looking stem and widely spaced laterals.",
+                "penalty": 2.0,
+                "frames": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "code": "LEAVES_TOO_SMALL",
+                "criterion": "structure",
+                "message": "Foliage is sparse and narrow, with almost no substantial spoon-shaped leaf mass for a small daisy-like herb.",
+                "penalty": 2.0,
+                "frames": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "rationale": "Development is mostly continuous: the stem elongates, laterals appear, buds form and swell, and flowers open only at the final mature frame. The branching pattern is consistent with the stated generator prompt, but the resulting architecture is much too slender and sparsely foliated for Bellis perennis. The flower heads are held reasonably upright and the plant does not visibly regress, collapse, or shift between frames.",
+            "measurements": {}
+          }
+        },
+        {
+          "attempt": 2,
+          "review": {
+            "backend": "api:gpt-6.1-terra",
+            "passed": true,
+            "unavailable": false,
+            "threshold": 6.0,
+            "scores": {
+              "structure": 6.0,
+              "coherence": 7.0,
+              "realism": 6.0
+            },
+            "codes": [
+              "FLOWERS_OVERSIZED",
+              "GROWTH_JUMP",
+              "HABIT_SPINDLY"
+            ],
+            "issues": [
+              {
+                "code": "GROWTH_JUMP",
+                "criterion": "coherence",
+                "message": "The plant changes abruptly from a tiny seedling at frame 0 to a fully elongated, leafy stem with multiple organs at frame 1.",
+                "penalty": 2.0,
+                "frames": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "code": "HABIT_SPINDLY",
+                "criterion": "structure",
+                "message": "The mature plant has a very thin, tall main stem with sparse foliage, giving it an implausibly elongated habit for this small low herb.",
+                "penalty": 2.0,
+                "frames": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "code": "FLOWERS_OVERSIZED",
+                "criterion": "structure",
+                "message": "The open flower heads are large relative to the narrow stem and sparse foliage, making the mature plant proportions feel unbalanced.",
+                "penalty": 2.0,
+                "frames": [
+                  5
+                ]
+              }
+            ],
+            "rationale": "The sequence follows the intended order reasonably well: elongation, lateral branching, bud swelling, and flowering occur in the expected progression, with no clear regression or major structural displacement. However, the plant is much more vertical and spindly than a plausible Bellis perennis, and the abrupt early enlargement reduces developmental continuity. The final flower heads are recognizable and generally held upright, but their size is disproportionate to the delicate branched plant.",
+            "measurements": {}
+          }
+        }
+      ],
+      "repair_history": [
+        {
+          "attempt": 0,
+          "findings": [
+            {
+              "code": "HABIT_SPINDLY",
+              "layer": "vlm",
+              "category": "structure",
+              "message": "The plant is implausibly tall and thin for Bellis perennis, with a long bare-looking stem and widely spaced laterals."
+            },
+            {
+              "code": "LEAVES_TOO_SMALL",
+              "layer": "vlm",
+              "category": "structure",
+              "message": "Foliage is sparse and narrow, with almost no substantial spoon-shaped leaf mass for a small daisy-like herb."
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "internode_length",
+                "value": 0.03
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "lateral_onset",
+                "value": 0.22
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "lateral_stagger",
+                "value": 0.0
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "leaf_scale",
+                "value": 1.5
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "stem_duration",
+                "value": 0.45
+              }
+            ],
+            "rationale": "The topology already satisfies the one-main-stem, 2-4-lateral, angle, order, and flower-count constraints. The visual defects are parameter-driven: minimum internode spacing and earlier, less staggered lateral emergence reduce the tall bare stem; the minimum stem duration limits excessive vertical elongation; maximum leaf scale restores substantial spoon-shaped foliage.",
+            "addressed": [
+              "HABIT_SPINDLY",
+              "LEAVES_TOO_SMALL"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.internode_length": [
+              0.036667,
+              0.03
+            ],
+            "params.leaf_scale": [
+              1.26777,
+              1.5
+            ],
+            "params.lateral_onset": [
+              0.28806,
+              0.22
+            ],
+            "params.lateral_stagger": [
+              0.043928,
+              0.0
+            ],
+            "params.stem_duration": [
+              0.502829,
+              0.45
+            ]
+          }
+        },
+        {
+          "attempt": 1,
+          "findings": [
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 1000002 and 11 interpenetrate",
+              "organ_ids": [
+                1000002,
+                11
+              ],
+              "organ_types": [
+                "leaf",
+                "flower"
+              ],
+              "frame": 24,
+              "value": 0.00035288680370684257,
+              "limit": 0.0002
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "leaf_scale",
+                "value": 1.2
+              }
+            ],
+            "rationale": "The topology and environment satisfy the prompt constraints. The minor leaf-flower interpenetration is caused by oversized leaves reaching the flower head; reducing leaf scale from its current maximum preserves the plant structure while providing clearance.",
+            "addressed": [
+              "GEOM_INTERSECTION"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.leaf_scale": [
+              1.5,
+              1.2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "daisy-1009444311",
+      "species": "daisy",
+      "profile": "proportions-v1",
+      "status": "rejected",
+      "n_repairs": 5,
+      "reject_reason": "repair_budget_exhausted",
+      "attempts": [
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": true,
+          "review_passed": false
+        },
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": true,
+          "review_passed": false
+        },
+        {
+          "hard_passed": false,
+          "review_passed": null
+        }
+      ],
+      "reviews": [
+        {
+          "attempt": 2,
+          "review": {
+            "backend": "api:gpt-6.1-terra",
+            "passed": false,
+            "unavailable": false,
+            "threshold": 6.0,
+            "scores": {
+              "structure": 4.0,
+              "coherence": 8.0,
+              "realism": 4.0
+            },
+            "codes": [
+              "FLOWERS_DROOP",
+              "HABIT_SPINDLY",
+              "LEAVES_TOO_SMALL"
+            ],
+            "issues": [
+              {
+                "code": "HABIT_SPINDLY",
+                "criterion": "structure",
+                "message": "The plant is much too tall and thin for Bellis perennis, with a long bare stem and widely spaced lateral flower stalks.",
+                "penalty": 2.0,
+                "frames": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "code": "LEAVES_TOO_SMALL",
+                "criterion": "structure",
+                "message": "Foliage is sparse and reduced to very narrow, tiny leaves; it does not provide the fuller leafy habit expected even with the generated branched-stem form.",
+                "penalty": 2.0,
+                "frames": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "code": "FLOWERS_DROOP",
+                "criterion": "realism",
+                "message": "Several mature flower heads, especially the upper heads, are angled downward or sideways rather than being held upright on their stalks.",
+                "penalty": 2.0,
+                "frames": [
+                  4,
+                  5
+                ]
+              }
+            ],
+            "rationale": "The sequence follows the requested developmental order: a closed seedling bud, elongation, branching, bud swelling, and flowering, with no clear regression or abrupt structural jump. However, the resulting architecture is implausibly tall and sparse for this low-growing daisy, and the small amount of foliage makes the plant read as a thin erect stem rather than a leafy herb. Flowering occurs at the appropriate stage, but some mature heads are poorly oriented and droop from their thin stalks.",
+            "measurements": {}
+          }
+        },
+        {
+          "attempt": 4,
+          "review": {
+            "backend": "api:gpt-6.1-terra",
+            "passed": false,
+            "unavailable": false,
+            "threshold": 6.0,
+            "scores": {
+              "structure": 5.0,
+              "coherence": 8.0,
+              "realism": 5.0
+            },
+            "codes": [
+              "FLOWERS_DROOP",
+              "HABIT_SPINDLY",
+              "LEAVES_TOO_SMALL"
+            ],
+            "issues": [
+              {
+                "code": "HABIT_SPINDLY",
+                "criterion": "structure",
+                "message": "The plant is much too tall, narrow, and sparsely foliated for Bellis perennis, which is normally a short, low herb with a basal rosette.",
+                "penalty": 2.0,
+                "frames": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "code": "LEAVES_TOO_SMALL",
+                "criterion": "structure",
+                "message": "Leaves are sparse and narrow, rather than forming the prominent spoon-shaped foliage expected for this species.",
+                "penalty": 2.0,
+                "frames": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "code": "FLOWERS_DROOP",
+                "criterion": "realism",
+                "message": "Several mature flower heads are held at strongly oblique angles instead of being presented mostly upright on their peduncles.",
+                "penalty": 2.0,
+                "frames": [
+                  4,
+                  5
+                ]
+              }
+            ],
+            "rationale": "The temporal sequence is generally coherent: the stem elongates, laterals appear, buds swell, and flowers open only at the flowering stage without visible regression. However, the architecture reads as a slender branched annual rather than the short, leafy, rosette-forming habit of Bellis perennis. The foliage is underdeveloped, and some flower heads are not naturally upright, reducing botanical realism.",
+            "measurements": {}
+          }
+        }
+      ],
+      "repair_history": [
+        {
+          "attempt": 0,
+          "findings": [
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 1000002 and 1000101 interpenetrate",
+              "organ_ids": [
+                1000002,
+                1000101
+              ],
+              "organ_types": [
+                "leaf",
+                "leaf"
+              ],
+              "frame": 14,
+              "value": 0.0042746395458247285,
+              "limit": 0.0002
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "scale",
+                "name": "leaf_scale",
+                "value": 0.65
+              }
+            ],
+            "rationale": "The only failure is leaf-leaf interpenetration, while the topology and environment satisfy the prompt constraints. Leaf scale is near its maximum, so reducing it is the smallest targeted adjustment to create clearance without changing branch count, angles, or growth grammar.",
+            "addressed": [
+              "GEOM_INTERSECTION"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.leaf_scale": [
+              1.487894,
+              0.967131
+            ]
+          }
+        },
+        {
+          "attempt": 1,
+          "findings": [
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 1000002 and 1000101 interpenetrate",
+              "organ_ids": [
+                1000002,
+                1000101
+              ],
+              "organ_types": [
+                "leaf",
+                "leaf"
+              ],
+              "frame": 25,
+              "value": 0.0016258970312784107,
+              "limit": 0.0002
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "scale",
+                "name": "leaf_scale",
+                "value": 0.65
+              }
+            ],
+            "rationale": "The sole failure is a leaf-leaf geometric intersection. Topology, branch count, branch angle, flowering limits, and environment satisfy the prompt constraints. Reducing leaf scale creates clearance with one bounded, targeted parameter adjustment and avoids changing the growth grammar.",
+            "addressed": [
+              "GEOM_INTERSECTION"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.leaf_scale": [
+              0.967131,
+              0.628635
+            ]
+          }
+        },
+        {
+          "attempt": 2,
+          "findings": [
+            {
+              "code": "HABIT_SPINDLY",
+              "layer": "vlm",
+              "category": "structure",
+              "message": "The plant is much too tall and thin for Bellis perennis, with a long bare stem and widely spaced lateral flower stalks."
+            },
+            {
+              "code": "LEAVES_TOO_SMALL",
+              "layer": "vlm",
+              "category": "structure",
+              "message": "Foliage is sparse and reduced to very narrow, tiny leaves; it does not provide the fuller leafy habit expected even with the generated branched-stem form."
+            },
+            {
+              "code": "FLOWERS_DROOP",
+              "layer": "vlm",
+              "category": "realism",
+              "message": "Several mature flower heads, especially the upper heads, are angled downward or sideways rather than being held upright on their stalks."
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "lateral_onset",
+                "value": 0.22
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "lateral_length_ratio",
+                "value": 1.2
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "leaf_scale",
+                "value": 0.9
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "stiffness",
+                "value": 3.2
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "gravitropism",
+                "value": 4.5
+              }
+            ],
+            "rationale": "The topology and environment satisfy the prompt constraints. Earlier lateral initiation and shorter lateral stalks reduce the long bare, widely spaced habit; increasing leaf scale restores fuller foliage; higher stiffness and gravitropism keep mature heads upright. All changes remain within bounds and preserve the required single main stem, 2-4 laterals, branch angle, flower limits, and terminal flowering.",
+            "addressed": [
+              "HABIT_SPINDLY",
+              "LEAVES_TOO_SMALL",
+              "FLOWERS_DROOP"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.lateral_length_ratio": [
+              1.550373,
+              1.2
+            ],
+            "params.leaf_scale": [
+              0.628635,
+              0.9
+            ],
+            "params.gravitropism": [
+              2.03099,
+              4.5
+            ],
+            "params.stiffness": [
+              2.32536,
+              3.2
+            ],
+            "params.lateral_onset": [
+              0.294067,
+              0.22
+            ]
+          }
+        },
+        {
+          "attempt": 3,
+          "findings": [
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 1000002 and 11 interpenetrate",
+              "organ_ids": [
+                1000002,
+                11
+              ],
+              "organ_types": [
+                "leaf",
+                "flower"
+              ],
+              "frame": 20,
+              "value": 0.0008387168897949005,
+              "limit": 0.0002
+            },
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 1000002 and 1000101 interpenetrate",
+              "organ_ids": [
+                1000002,
+                1000101
+              ],
+              "organ_types": [
+                "leaf",
+                "leaf"
+              ],
+              "frame": 13,
+              "value": 0.002588167630387153,
+              "limit": 0.0002
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "scale",
+                "name": "leaf_scale",
+                "value": 0.65
+              }
+            ],
+            "rationale": "Both failures are local geometry intersections involving leaf 1000002: one with a flower and one with another leaf. Reducing leaf scale creates clearance around adjacent organs with a single bounded parameter adjustment, while preserving the required topology, branch angle, flower limits, and environment.",
+            "addressed": [
+              "GEOM_INTERSECTION"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.leaf_scale": [
+              0.9,
+              0.585
+            ]
+          }
+        },
+        {
+          "attempt": 4,
+          "findings": [
+            {
+              "code": "HABIT_SPINDLY",
+              "layer": "vlm",
+              "category": "structure",
+              "message": "The plant is much too tall, narrow, and sparsely foliated for Bellis perennis, which is normally a short, low herb with a basal rosette."
+            },
+            {
+              "code": "LEAVES_TOO_SMALL",
+              "layer": "vlm",
+              "category": "structure",
+              "message": "Leaves are sparse and narrow, rather than forming the prominent spoon-shaped foliage expected for this species."
+            },
+            {
+              "code": "FLOWERS_DROOP",
+              "layer": "vlm",
+              "category": "realism",
+              "message": "Several mature flower heads are held at strongly oblique angles instead of being presented mostly upright on their peduncles."
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "leaf_scale",
+                "value": 1.1
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "stiffness",
+                "value": 4.0
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "gravitropism",
+                "value": 6.0
+              }
+            ],
+            "rationale": "The topology and environment satisfy the prompt constraints. Increasing leaf scale restores the prominent basal foliage and reduces the sparse, spindly appearance. Maximizing stiffness and gravitropism keeps mature flower heads upright while preserving the required single stem, 2-4 laterals, branch-angle range, and flower limits.",
+            "addressed": [
+              "HABIT_SPINDLY",
+              "LEAVES_TOO_SMALL",
+              "FLOWERS_DROOP"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.leaf_scale": [
+              0.585,
+              1.1
+            ],
+            "params.gravitropism": [
+              4.5,
+              6.0
+            ],
+            "params.stiffness": [
+              3.2,
+              4.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "sunflower-0000000000",
+      "species": "sunflower",
+      "profile": "proportions-v1",
+      "status": "repaired",
+      "n_repairs": 3,
+      "reject_reason": "",
+      "attempts": [
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": true,
+          "review_passed": true
+        }
+      ],
+      "reviews": [
+        {
+          "attempt": 3,
+          "review": {
+            "backend": "api:gpt-6.1-terra",
+            "passed": true,
+            "unavailable": false,
+            "threshold": 6.0,
+            "scores": {
+              "structure": 6.0,
+              "coherence": 9.0,
+              "realism": 7.0
+            },
+            "codes": [
+              "FLOWERS_OVERSIZED",
+              "HABIT_SPINDLY",
+              "LEAVES_TOO_SMALL"
+            ],
+            "issues": [
+              {
+                "code": "HABIT_SPINDLY",
+                "criterion": "structure",
+                "message": "The stem is very thin and tall relative to the plant height, especially by maturity, giving the sunflower an implausibly spindly architecture.",
+                "penalty": 2.0,
+                "frames": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "code": "LEAVES_TOO_SMALL",
+                "criterion": "structure",
+                "message": "The foliage is sparse and the leaves remain narrow and small; a mature Helianthus annuus should have several large, broad leaves along the main stem.",
+                "penalty": 2.0,
+                "frames": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "code": "FLOWERS_OVERSIZED",
+                "criterion": "realism",
+                "message": "The open heads, particularly the lateral head, are disproportionately large relative to the thin stem and limited foliage supporting them.",
+                "penalty": 2.0,
+                "frames": [
+                  5
+                ]
+              }
+            ],
+            "rationale": "The sequence follows the requested developmental order: a closed seedling progresses through stem elongation, lateral branching, bud swelling, and flowering without visible regression or major structural jumps. The one main stem and two single-flowered laterals are broadly plausible, and the heads remain mostly upright. However, the mature plant is too thin and sparsely foliated for a robust branched sunflower, while the flower heads are large relative to the supporting architecture.",
+            "measurements": {}
+          }
+        }
+      ],
+      "repair_history": [
+        {
+          "attempt": 0,
+          "findings": [
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                2
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 16,
+              "value": 0.3520179195546088,
+              "limit": 0.8
+            },
+            {
+              "code": "FLOWER_OPENS_IMMATURE",
+              "layer": "hard",
+              "category": "temporal",
+              "message": "flower opens before its bud has swollen",
+              "organ_ids": [
+                11
+              ],
+              "organ_types": [
+                "flower"
+              ],
+              "frame": 17,
+              "value": 0.5135102917425068,
+              "limit": 0.8
+            },
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 0 and 11 interpenetrate",
+              "organ_ids": [
+                0,
+                11
+              ],
+              "organ_types": [
+                "stem",
+                "flower"
+              ],
+              "frame": 25,
+              "value": 0.006225581345624237,
+              "limit": 0.0002
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "flowering_time",
+                "value": 0.72
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "swell_rate",
+                "value": 8.0
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "branch_angle_deg",
+                "value": 45.0
+              }
+            ],
+            "rationale": "The flowers open before reaching the required bud-swelling threshold because flowering occurs too early relative to swelling, compounded by the minimum swell rate. Delaying flowering and increasing swell rate establishes the required bud-before-flower sequence. Raising the branch angle to the allowed upper bound provides more clearance between the lateral flower and the main stem, resolving the detected interpenetration without changing topology.",
+            "addressed": [
+              "FLOWER_OPENS_IMMATURE",
+              "GEOM_INTERSECTION"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.branch_angle_deg": [
+              30.0,
+              45.0
+            ],
+            "params.swell_rate": [
+              3.5,
+              8.0
+            ],
+            "params.flowering_time": [
+              0.58,
+              0.72
+            ]
+          }
+        },
+        {
+          "attempt": 1,
+          "findings": [
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 1000005 and 11 interpenetrate",
+              "organ_ids": [
+                1000005,
+                11
+              ],
+              "organ_types": [
+                "leaf",
+                "flower"
+              ],
+              "frame": 23,
+              "value": 0.003608521886061567,
+              "limit": 0.0002
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "leaf_scale",
+                "value": 0.9
+              }
+            ],
+            "rationale": "The remaining failure is a localized leaf-flower interpenetration, while topology and all prompt constraints are valid. The leaf scale is near its upper bound; reducing it to 0.9 provides clearance around the terminal flower without changing branch count, angle, flower sequence, or topology.",
+            "addressed": [
+              "GEOM_INTERSECTION"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.leaf_scale": [
+              1.370442,
+              0.9
+            ]
+          }
+        },
+        {
+          "attempt": 2,
+          "findings": [
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 1000005 and 11 interpenetrate",
+              "organ_ids": [
+                1000005,
+                11
+              ],
+              "organ_types": [
+                "leaf",
+                "flower"
+              ],
+              "frame": 23,
+              "value": 0.003336316453015276,
+              "limit": 0.0002
+            },
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 1000007 and 11 interpenetrate",
+              "organ_ids": [
+                1000007,
+                11
+              ],
+              "organ_types": [
+                "leaf",
+                "flower"
+              ],
+              "frame": 25,
+              "value": 0.0017910758071726495,
+              "limit": 0.0002
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "leaf_scale",
+                "value": 0.65
+              }
+            ],
+            "rationale": "Both failures are localized leaf-flower interpenetrations involving the same flower organ. Reducing leaf scale within its allowed bounds provides clearance without changing the valid one-stem, one-to-two-lateral topology, branch angle, flower count, or developmental sequence.",
+            "addressed": [
+              "GEOM_INTERSECTION"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.leaf_scale": [
+              0.9,
+              0.65
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "sunflower-0272962874",
+      "species": "sunflower",
+      "profile": "proportions-v1",
+      "status": "rejected",
+      "n_repairs": 5,
+      "reject_reason": "repair_budget_exhausted",
+      "attempts": [
+        {
+          "hard_passed": true,
+          "review_passed": false
+        },
+        {
+          "hard_passed": true,
+          "review_passed": false
+        },
+        {
+          "hard_passed": true,
+          "review_passed": false
+        },
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": false,
+          "review_passed": null
+        },
+        {
+          "hard_passed": false,
+          "review_passed": null
+        }
+      ],
+      "reviews": [
+        {
+          "attempt": 0,
+          "review": {
+            "backend": "api:gpt-6.1-terra",
+            "passed": false,
+            "unavailable": false,
+            "threshold": 6.0,
+            "scores": {
+              "structure": 3.0,
+              "coherence": 8.0,
+              "realism": 5.0
+            },
+            "codes": [
+              "FLOWERS_TOO_SMALL",
+              "HABIT_SPINDLY",
+              "LEAVES_TOO_SMALL"
+            ],
+            "issues": [
+              {
+                "code": "HABIT_SPINDLY",
+                "criterion": "structure",
+                "message": "The main stem is implausibly thin and tall for a robust branched sunflower.",
+                "penalty": 2.0,
+                "frames": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "code": "LEAVES_TOO_SMALL",
+                "criterion": "structure",
+                "message": "Foliage is sparse and narrow; sunflower leaves should be broad, numerous, and prominent along the stem.",
+                "penalty": 2.0,
+                "frames": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "code": "FLOWERS_TOO_SMALL",
+                "criterion": "structure",
+                "message": "The terminal and lateral flower heads are far too small for Helianthus annuus, especially the terminal head, which should dominate the mature plant.",
+                "penalty": 2.0,
+                "frames": [
+                  4,
+                  5
+                ]
+              }
+            ],
+            "rationale": "The sequence follows the requested developmental order: elongation, lateral emergence, bud swelling, and flowering occur progressively, with no clear disappearance or regression. The plant remains upright and the small lateral branches carry individual heads as requested. However, its architecture is much too slender and sparsely foliated for a robust sunflower, and the mature flower heads are undersized relative to the plant and species. The final posture shows only a mild lean and is not excessively collapsed.",
+            "measurements": {}
+          }
+        },
+        {
+          "attempt": 1,
+          "review": {
+            "backend": "api:gpt-6.1-terra",
+            "passed": false,
+            "unavailable": false,
+            "threshold": 6.0,
+            "scores": {
+              "structure": 5.0,
+              "coherence": 8.0,
+              "realism": 5.0
+            },
+            "codes": [
+              "FLOWERS_DROOP",
+              "HABIT_SPINDLY"
+            ],
+            "issues": [
+              {
+                "code": "HABIT_SPINDLY",
+                "criterion": "realism",
+                "message": "The main stem is very thin and lightly built for a robust, broad-leaved sunflower, especially at maturity.",
+                "penalty": 2.0,
+                "frames": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "code": "FLOWERS_DROOP",
+                "criterion": "realism",
+                "message": "The mature terminal head is held nearly horizontal and appears to sag rather than remaining naturally supported above the stem.",
+                "penalty": 2.0,
+                "frames": [
+                  5
+                ]
+              }
+            ],
+            "rationale": "The sequence progresses coherently from a small closed seedling through elongation, budding, and flowering, with no obvious regression or abrupt growth jump. The plant has a plausible upright central stem and broad leaves, but the architecture is sparse for Helianthus annuus: the stem is unusually slender and the expected one or two side flower stalks and their smaller heads are largely absent. The mature flower is recognizable and opens at the correct stage, though its final posture is somewhat drooping and the whole plant remains less robust than expected.",
+            "measurements": {}
+          }
+        },
+        {
+          "attempt": 2,
+          "review": {
+            "backend": "api:gpt-6.1-terra",
+            "passed": false,
+            "unavailable": false,
+            "threshold": 6.0,
+            "scores": {
+              "structure": 5.0,
+              "coherence": 8.0,
+              "realism": 6.0
+            },
+            "codes": [
+              "FLOWERS_TOO_SMALL",
+              "HABIT_SPINDLY",
+              "STRUCTURE_SHIFTS"
+            ],
+            "issues": [
+              {
+                "code": "HABIT_SPINDLY",
+                "criterion": "structure",
+                "message": "The main stem is excessively thin and elongated for a robust branched sunflower, with sparse foliage along its height.",
+                "penalty": 2.0,
+                "frames": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "code": "FLOWERS_TOO_SMALL",
+                "criterion": "structure",
+                "message": "The terminal flower head remains too small relative to the mature plant and does not develop the very large head typical of Helianthus annuus.",
+                "penalty": 2.0,
+                "frames": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "code": "STRUCTURE_SHIFTS",
+                "criterion": "coherence",
+                "message": "The requested 1-2 side flower stalks do not develop into visible branches or flowers; the sequence remains essentially a single terminal-stem plant.",
+                "penalty": 2.0,
+                "frames": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "rationale": "The sequence progresses smoothly from seedling through elongation, budding, and flowering without obvious regression or abrupt size jumps. The upright posture is generally plausible, but the plant is too slender, side branching is absent, and the terminal head is undersized for a mature sunflower. The final head also appears unusually flat and horizontally presented rather than a substantial, naturally held sunflower head.",
+            "measurements": {}
+          }
+        }
+      ],
+      "repair_history": [
+        {
+          "attempt": 0,
+          "findings": [
+            {
+              "code": "HABIT_SPINDLY",
+              "layer": "vlm",
+              "category": "structure",
+              "message": "The main stem is implausibly thin and tall for a robust branched sunflower."
+            },
+            {
+              "code": "LEAVES_TOO_SMALL",
+              "layer": "vlm",
+              "category": "structure",
+              "message": "Foliage is sparse and narrow; sunflower leaves should be broad, numerous, and prominent along the stem."
+            },
+            {
+              "code": "FLOWERS_TOO_SMALL",
+              "layer": "vlm",
+              "category": "structure",
+              "message": "The terminal and lateral flower heads are far too small for Helianthus annuus, especially the terminal head, which should dominate the mature plant."
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "internode_length",
+                "value": 0.03
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "stem_radius_scale",
+                "value": 1.4
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "leaf_scale",
+                "value": 1.5
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "head_scale",
+                "value": 1.5
+              }
+            ],
+            "rationale": "The topology satisfies the required single main stem, 1-2 laterals, branch angle, flower count, and branch-order constraints. The failures are morphological: shorten internodes and maximize stem radius to reduce the tall, thin habit, while increasing leaf and head scales to produce the broad foliage and dominant sunflower heads required by the visual review. All values remain within bounds and do not alter the constrained topology.",
+            "addressed": [
+              "HABIT_SPINDLY",
+              "LEAVES_TOO_SMALL",
+              "FLOWERS_TOO_SMALL"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.internode_length": [
+              0.055,
+              0.03
+            ],
+            "params.head_scale": [
+              1.373032,
+              1.5
+            ],
+            "params.leaf_scale": [
+              1.408571,
+              1.5
+            ],
+            "params.stem_radius_scale": [
+              1.392879,
+              1.4
+            ]
+          }
+        },
+        {
+          "attempt": 1,
+          "findings": [
+            {
+              "code": "HABIT_SPINDLY",
+              "layer": "vlm",
+              "category": "realism",
+              "message": "The main stem is very thin and lightly built for a robust, broad-leaved sunflower, especially at maturity."
+            },
+            {
+              "code": "FLOWERS_DROOP",
+              "layer": "vlm",
+              "category": "realism",
+              "message": "The mature terminal head is held nearly horizontal and appears to sag rather than remaining naturally supported above the stem."
+            }
+          ],
+          "plan": {
+            "cause": "params",
+            "rerun_from": "procedural",
+            "actions": [
+              {
+                "target": "params",
+                "op": "set",
+                "name": "stiffness",
+                "value": 4.0
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "swell_rate",
+                "value": 16.0
+              },
+              {
+                "target": "params",
+                "op": "set",
+                "name": "swell_onset",
+                "value": 0.42
+              }
+            ],
+            "rationale": "The topology already satisfies all structural constraints, and stem radius and internode settings are already at their corrective limits. The remaining failures are morphological: stronger stiffness prevents the mature terminal head from sagging, while faster and earlier stem swelling gives the sunflower a robust mature stem rather than a spindly one. All values remain within bounds.",
+            "addressed": [
+              "HABIT_SPINDLY",
+              "FLOWERS_DROOP"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {
+            "params.swell_rate": [
+              9.833333,
+              16.0
+            ],
+            "params.stiffness": [
+              1.60099,
+              4.0
+            ],
+            "params.swell_onset": [
+              0.50772,
+              0.42
+            ]
+          }
+        },
+        {
+          "attempt": 2,
+          "findings": [
+            {
+              "code": "HABIT_SPINDLY",
+              "layer": "vlm",
+              "category": "structure",
+              "message": "The main stem is excessively thin and elongated for a robust branched sunflower, with sparse foliage along its height."
+            },
+            {
+              "code": "FLOWERS_TOO_SMALL",
+              "layer": "vlm",
+              "category": "structure",
+              "message": "The terminal flower head remains too small relative to the mature plant and does not develop the very large head typical of Helianthus annuus."
+            },
+            {
+              "code": "STRUCTURE_SHIFTS",
+              "layer": "vlm",
+              "category": "coherence",
+              "message": "The requested 1-2 side flower stalks do not develop into visible branches or flowers; the sequence remains essentially a single terminal-stem plant."
+            }
+          ],
+          "plan": {
+            "cause": "grammar",
+            "rerun_from": "lsystem",
+            "actions": [
+              {
+                "target": "grammar",
+                "op": "resample"
+              }
+            ],
+            "rationale": "The missing visible lateral flower stalks indicate a topology failure, not a parameter shortfall. The relevant morphology controls are already at their bounds after prior attempts, and environment changes are not a reliable fix for absent branches. Resample the grammar topology while preserving the prompt constraints: one main stem, 1-2 laterals, branch angles of 30°-45°, and no more than one flower per branch.",
+            "addressed": [
+              "HABIT_SPINDLY",
+              "FLOWERS_TOO_SMALL",
+              "STRUCTURE_SHIFTS"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {},
+          "topology_seed": 8146,
+          "signature": "2d9a6fa69fd1fcc1"
+        },
+        {
+          "attempt": 3,
+          "findings": [
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 0 and 11 interpenetrate",
+              "organ_ids": [
+                0,
+                11
+              ],
+              "organ_types": [
+                "stem",
+                "flower"
+              ],
+              "frame": 25,
+              "value": 0.0067130280965568365,
+              "limit": 0.0002
+            },
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 0 and 21 interpenetrate",
+              "organ_ids": [
+                0,
+                21
+              ],
+              "organ_types": [
+                "stem",
+                "flower"
+              ],
+              "frame": 25,
+              "value": 0.006367906334720952,
+              "limit": 0.0002
+            },
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 3 and 21 interpenetrate",
+              "organ_ids": [
+                3,
+                21
+              ],
+              "organ_types": [
+                "flower",
+                "flower"
+              ],
+              "frame": 18,
+              "value": 0.0022261893517845147,
+              "limit": 0.0002
+            },
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 1000005 and 11 interpenetrate",
+              "organ_ids": [
+                1000005,
+                11
+              ],
+              "organ_types": [
+                "leaf",
+                "flower"
+              ],
+              "frame": 20,
+              "value": 0.006662595014586314,
+              "limit": 0.0002
+            },
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 1000006 and 21 interpenetrate",
+              "organ_ids": [
+                1000006,
+                21
+              ],
+              "organ_types": [
+                "leaf",
+                "flower"
+              ],
+              "frame": 22,
+              "value": 0.002682696258901941,
+              "limit": 0.0002
+            }
+          ],
+          "plan": {
+            "cause": "grammar",
+            "rerun_from": "lsystem",
+            "actions": [
+              {
+                "target": "grammar",
+                "op": "resample"
+              }
+            ],
+            "rationale": "The failures are multiple localized interpenetrations among stems, flowers, and leaves, indicating an invalid organ placement/topology rather than a global growth or environment issue. Existing morphology parameters are already at corrective bounds, and changing the environment would not reliably separate these specific organs. Resample the topology while preserving one main stem, 1-2 first-order laterals, 30°-45° branch angles, one flower maximum per branch, and terminal flowers.",
+            "addressed": [
+              "GEOM_INTERSECTION"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {},
+          "topology_seed": 16065,
+          "signature": "a8ce7ec34c2fa29d"
+        },
+        {
+          "attempt": 4,
+          "findings": [
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 0 and 11 interpenetrate",
+              "organ_ids": [
+                0,
+                11
+              ],
+              "organ_types": [
+                "stem",
+                "flower"
+              ],
+              "frame": 25,
+              "value": 0.008678087712018973,
+              "limit": 0.0002
+            },
+            {
+              "code": "GEOM_INTERSECTION",
+              "layer": "hard",
+              "category": "geometry",
+              "message": "organs 1000007 and 11 interpenetrate",
+              "organ_ids": [
+                1000007,
+                11
+              ],
+              "organ_types": [
+                "leaf",
+                "flower"
+              ],
+              "frame": 25,
+              "value": 0.00698664291441399,
+              "limit": 0.0002
+            }
+          ],
+          "plan": {
+            "cause": "grammar",
+            "rerun_from": "lsystem",
+            "actions": [
+              {
+                "target": "grammar",
+                "op": "resample"
+              }
+            ],
+            "rationale": "The two hard failures are localized interpenetrations involving the same flower with the main stem and a leaf, indicating an invalid organ placement/topology rather than a global growth or environment issue. Resample the topology while preserving one main stem, 1-2 first-order laterals, 30°-45° branch angles, terminal flowers, and at most one flower per branch.",
+            "addressed": [
+              "GEOM_INTERSECTION"
+            ],
+            "planner": "llm:gpt-6.1-terra"
+          },
+          "changes": {},
+          "topology_seed": 23984,
+          "signature": "3b14985e070a7f7f"
+        }
+      ]
+    }
+  ],
+  "qc": {
+    "n_processed": 140,
+    "n_accepted": 94,
+    "n_rejected": 46,
+    "status": {
+      "repaired": 50,
+      "accepted": 44,
+      "rejected": 46
+    },
+    "initial_failure_codes": {
+      "FLOWER_OPENS_IMMATURE": 7,
+      "FLOWER_NOT_OPEN_AT_MATURITY": 3,
+      "GEOM_INTERSECTION": 33,
+      "HABIT_SPINDLY": 54,
+      "LEAVES_TOO_SMALL": 51,
+      "FLOWERS_TOO_SMALL": 28,
+      "FLOWERING_ORDER": 4,
+      "FLOWERS_OVERSIZED": 4,
+      "HABIT_COLLAPSED": 2,
+      "FLOWERS_DROOP": 5,
+      "PLANT_LEANING": 1,
+      "GROWTH_JUMP": 1
+    },
+    "repair_causes": {
+      "params": 267,
+      "grammar": 55,
+      "env": 6
+    },
+    "repairs_per_sample": {
+      "0": 44,
+      "1": 24,
+      "2": 15,
+      "5": 49,
+      "3": 3,
+      "4": 5
+    },
+    "first_pass_rate": 0.3142857142857143,
+    "final_acceptance_rate": 0.6714285714285714,
+    "repaired_share_of_failures": 0.5208333333333334,
+    "seconds_per_sample": 170.1960385714286,
+    "api": {
+      "calls": 566,
+      "failures": 0,
+      "prompt_tokens": 3558906,
+      "cached_tokens": 2384640,
+      "completion_tokens": 265409,
+      "reasoning_tokens": 161478,
+      "seconds": 23416.700000000004
+    }
+  },
+  "cohorts": [
+    {
+      "profile": "legacy",
+      "species": "chondrilla",
+      "n_processed": 20,
+      "n_accepted": 20,
+      "n_rejected": 0,
+      "status": {
+        "repaired": 3,
+        "accepted": 17
+      },
+      "first_pass_rate": 0.85,
+      "first_attempt_hard_rule_pass_rate": 0.85,
+      "first_attempt_review_pass_rate": 1.0,
+      "all_reviews_pass_rate": 1.0,
+      "final_acceptance_rate": 1.0,
+      "accepted_hard_rule_pass_rate": 1.0,
+      "accepted_review_pass_rate": 1.0,
+      "repaired_share_of_failures": 1.0,
+      "initial_failure_codes": {
+        "FLOWER_OPENS_IMMATURE": 1,
+        "FLOWER_NOT_OPEN_AT_MATURITY": 1,
+        "GEOM_INTERSECTION": 1
+      },
+      "repair_causes": {
+        "params": 8
+      },
+      "repairs_per_sample": {
+        "0": 17,
+        "1": 1,
+        "2": 1,
+        "5": 1
+      },
+      "reject_reasons": {},
+      "cpu_seconds_per_sample": 33.4648,
+      "api": {
+        "samples": 20,
+        "totals": {
+          "calls": 28,
+          "failures": 0,
+          "prompt_tokens": 172809,
+          "cached_tokens": 97920,
+          "completion_tokens": 10924,
+          "reasoning_tokens": 7138,
+          "seconds": 661.78
+        },
+        "per_sample": {
+          "calls": 1.4,
+          "failures": 0.0,
+          "prompt_tokens": 8640.45,
+          "cached_tokens": 4896.0,
+          "completion_tokens": 546.2,
+          "reasoning_tokens": 356.9,
+          "seconds": 33.09
+        }
+      },
+      "planners": {
+        "llm:gpt-6.1-terra": 8
+      }
+    },
+    {
+      "profile": "legacy",
+      "species": "daisy",
+      "n_processed": 20,
+      "n_accepted": 4,
+      "n_rejected": 16,
+      "status": {
+        "rejected": 16,
+        "repaired": 3,
+        "accepted": 1
+      },
+      "first_pass_rate": 0.05,
+      "first_attempt_hard_rule_pass_rate": 0.95,
+      "first_attempt_review_pass_rate": 0.052632,
+      "all_reviews_pass_rate": 0.085106,
+      "final_acceptance_rate": 0.2,
+      "accepted_hard_rule_pass_rate": 1.0,
+      "accepted_review_pass_rate": 1.0,
+      "repaired_share_of_failures": 0.157895,
+      "initial_failure_codes": {
+        "HABIT_SPINDLY": 18,
+        "LEAVES_TOO_SMALL": 18,
+        "FLOWERS_TOO_SMALL": 8,
+        "FLOWERING_ORDER": 3,
+        "FLOWERS_OVERSIZED": 2,
+        "HABIT_COLLAPSED": 2,
+        "FLOWERS_DROOP": 2,
+        "FLOWER_OPENS_IMMATURE": 1,
+        "PLANT_LEANING": 1,
+        "GROWTH_JUMP": 1
+      },
+      "repair_causes": {
+        "params": 57,
+        "grammar": 26,
+        "env": 1
+      },
+      "repairs_per_sample": {
+        "0": 1,
+        "1": 2,
+        "2": 1,
+        "5": 16
+      },
+      "reject_reasons": {
+        "repair_budget_exhausted": 16
+      },
+      "cpu_seconds_per_sample": 190.3428,
+      "api": {
+        "samples": 20,
+        "totals": {
+          "calls": 131,
+          "failures": 0,
+          "prompt_tokens": 840125,
+          "cached_tokens": 552064,
+          "completion_tokens": 65024,
+          "reasoning_tokens": 39197,
+          "seconds": 3776.84
+        },
+        "per_sample": {
+          "calls": 6.55,
+          "failures": 0.0,
+          "prompt_tokens": 42006.25,
+          "cached_tokens": 27603.2,
+          "completion_tokens": 3251.2,
+          "reasoning_tokens": 1959.85,
+          "seconds": 188.84
+        }
+      },
+      "planners": {
+        "llm:gpt-6.1-terra": 83,
+        "rule-based-v1": 1
+      }
+    },
+    {
+      "profile": "legacy",
+      "species": "cosmos",
+      "n_processed": 20,
+      "n_accepted": 20,
+      "n_rejected": 0,
+      "status": {
+        "repaired": 8,
+        "accepted": 12
+      },
+      "first_pass_rate": 0.6,
+      "first_attempt_hard_rule_pass_rate": 0.75,
+      "first_attempt_review_pass_rate": 0.8,
+      "all_reviews_pass_rate": 0.833333,
+      "final_acceptance_rate": 1.0,
+      "accepted_hard_rule_pass_rate": 1.0,
+      "accepted_review_pass_rate": 1.0,
+      "repaired_share_of_failures": 1.0,
+      "initial_failure_codes": {
+        "HABIT_SPINDLY": 3,
+        "LEAVES_TOO_SMALL": 3,
+        "GEOM_INTERSECTION": 3,
+        "FLOWERS_TOO_SMALL": 2,
+        "FLOWER_OPENS_IMMATURE": 1,
+        "FLOWER_NOT_OPEN_AT_MATURITY": 1,
+        "FLOWERS_DROOP": 1
+      },
+      "repair_causes": {
+        "params": 15
+      },
+      "repairs_per_sample": {
+        "0": 12,
+        "1": 4,
+        "2": 3,
+        "5": 1
+      },
+      "reject_reasons": {},
+      "cpu_seconds_per_sample": 55.0834,
+      "api": {
+        "samples": 20,
+        "totals": {
+          "calls": 39,
+          "failures": 0,
+          "prompt_tokens": 239050,
+          "cached_tokens": 162688,
+          "completion_tokens": 19445,
+          "reasoning_tokens": 11928,
+          "seconds": 1092.06
+        },
+        "per_sample": {
+          "calls": 1.95,
+          "failures": 0.0,
+          "prompt_tokens": 11952.5,
+          "cached_tokens": 8134.4,
+          "completion_tokens": 972.25,
+          "reasoning_tokens": 596.4,
+          "seconds": 54.6
+        }
+      },
+      "planners": {
+        "llm:gpt-6.1-terra": 15
+      }
+    },
+    {
+      "profile": "legacy",
+      "species": "sunflower",
+      "n_processed": 20,
+      "n_accepted": 14,
+      "n_rejected": 6,
+      "status": {
+        "repaired": 11,
+        "rejected": 6,
+        "accepted": 3
+      },
+      "first_pass_rate": 0.15,
+      "first_attempt_hard_rule_pass_rate": 0.85,
+      "first_attempt_review_pass_rate": 0.176471,
+      "all_reviews_pass_rate": 0.333333,
+      "final_acceptance_rate": 0.7,
+      "accepted_hard_rule_pass_rate": 1.0,
+      "accepted_review_pass_rate": 1.0,
+      "repaired_share_of_failures": 0.647059,
+      "initial_failure_codes": {
+        "HABIT_SPINDLY": 14,
+        "LEAVES_TOO_SMALL": 13,
+        "FLOWERS_TOO_SMALL": 12,
+        "GEOM_INTERSECTION": 2,
+        "FLOWER_OPENS_IMMATURE": 1,
+        "FLOWERS_OVERSIZED": 1,
+        "FLOWERING_ORDER": 1,
+        "FLOWERS_DROOP": 1
+      },
+      "repair_causes": {
+        "params": 37,
+        "env": 2,
+        "grammar": 10
+      },
+      "repairs_per_sample": {
+        "0": 3,
+        "1": 4,
+        "2": 6,
+        "3": 1,
+        "5": 6
+      },
+      "reject_reasons": {
+        "repair_budget_exhausted": 6
+      },
+      "cpu_seconds_per_sample": 129.3278,
+      "api": {
+        "samples": 20,
+        "totals": {
+          "calls": 91,
+          "failures": 0,
+          "prompt_tokens": 570853,
+          "cached_tokens": 383104,
+          "completion_tokens": 44058,
+          "reasoning_tokens": 26142,
+          "seconds": 2565.63
+        },
+        "per_sample": {
+          "calls": 4.55,
+          "failures": 0.0,
+          "prompt_tokens": 28542.65,
+          "cached_tokens": 19155.2,
+          "completion_tokens": 2202.9,
+          "reasoning_tokens": 1307.1,
+          "seconds": 128.28
+        }
+      },
+      "planners": {
+        "llm:gpt-6.1-terra": 49
+      }
+    },
+    {
+      "profile": "legacy",
+      "species": "cornflower",
+      "n_processed": 20,
+      "n_accepted": 20,
+      "n_rejected": 0,
+      "status": {
+        "repaired": 11,
+        "accepted": 9
+      },
+      "first_pass_rate": 0.45,
+      "first_attempt_hard_rule_pass_rate": 0.9,
+      "first_attempt_review_pass_rate": 0.5,
+      "all_reviews_pass_rate": 0.645161,
+      "final_acceptance_rate": 1.0,
+      "accepted_hard_rule_pass_rate": 1.0,
+      "accepted_review_pass_rate": 1.0,
+      "repaired_share_of_failures": 1.0,
+      "initial_failure_codes": {
+        "HABIT_SPINDLY": 9,
+        "LEAVES_TOO_SMALL": 9,
+        "FLOWERS_TOO_SMALL": 4,
+        "FLOWER_OPENS_IMMATURE": 1,
+        "FLOWER_NOT_OPEN_AT_MATURITY": 1,
+        "FLOWERS_OVERSIZED": 1
+      },
+      "repair_causes": {
+        "params": 13,
+        "grammar": 2
+      },
+      "repairs_per_sample": {
+        "0": 9,
+        "1": 9,
+        "2": 1,
+        "4": 1
+      },
+      "reject_reasons": {},
+      "cpu_seconds_per_sample": 58.4134,
+      "api": {
+        "samples": 20,
+        "totals": {
+          "calls": 46,
+          "failures": 0,
+          "prompt_tokens": 280217,
+          "cached_tokens": 191104,
+          "completion_tokens": 21375,
+          "reasoning_tokens": 11996,
+          "seconds": 1158.52
+        },
+        "per_sample": {
+          "calls": 2.3,
+          "failures": 0.0,
+          "prompt_tokens": 14010.85,
+          "cached_tokens": 9555.2,
+          "completion_tokens": 1068.75,
+          "reasoning_tokens": 599.8,
+          "seconds": 57.93
+        }
+      },
+      "planners": {
+        "llm:gpt-6.1-terra": 15
+      }
+    },
+    {
+      "profile": "proportions-v1",
+      "species": "daisy",
+      "n_processed": 20,
+      "n_accepted": 8,
+      "n_rejected": 12,
+      "status": {
+        "rejected": 12,
+        "repaired": 8
+      },
+      "first_pass_rate": 0.0,
+      "first_attempt_hard_rule_pass_rate": 0.45,
+      "first_attempt_review_pass_rate": 0.0,
+      "all_reviews_pass_rate": 0.170213,
+      "final_acceptance_rate": 0.4,
+      "accepted_hard_rule_pass_rate": 1.0,
+      "accepted_review_pass_rate": 1.0,
+      "repaired_share_of_failures": 0.4,
+      "initial_failure_codes": {
+        "GEOM_INTERSECTION": 10,
+        "HABIT_SPINDLY": 9,
+        "LEAVES_TOO_SMALL": 7,
+        "FLOWER_OPENS_IMMATURE": 1,
+        "FLOWERS_TOO_SMALL": 1,
+        "FLOWERS_DROOP": 1
+      },
+      "repair_causes": {
+        "params": 72,
+        "env": 3,
+        "grammar": 11
+      },
+      "repairs_per_sample": {
+        "1": 1,
+        "2": 2,
+        "4": 4,
+        "5": 13
+      },
+      "reject_reasons": {
+        "repair_budget_exhausted": 12
+      },
+      "cpu_seconds_per_sample": 486.4414,
+      "api": {
+        "samples": 20,
+        "totals": {
+          "calls": 133,
+          "failures": 0,
+          "prompt_tokens": 837005,
+          "cached_tokens": 588160,
+          "completion_tokens": 62871,
+          "reasoning_tokens": 39208,
+          "seconds": 9510.59
+        },
+        "per_sample": {
+          "calls": 6.65,
+          "failures": 0.0,
+          "prompt_tokens": 41850.25,
+          "cached_tokens": 29408.0,
+          "completion_tokens": 3143.55,
+          "reasoning_tokens": 1960.4,
+          "seconds": 475.53
+        }
+      },
+      "planners": {
+        "llm:gpt-6.1-terra": 86
+      }
+    },
+    {
+      "profile": "proportions-v1",
+      "species": "sunflower",
+      "n_processed": 20,
+      "n_accepted": 8,
+      "n_rejected": 12,
+      "status": {
+        "repaired": 6,
+        "rejected": 12,
+        "accepted": 2
+      },
+      "first_pass_rate": 0.1,
+      "first_attempt_hard_rule_pass_rate": 0.15,
+      "first_attempt_review_pass_rate": 0.666667,
+      "all_reviews_pass_rate": 0.296296,
+      "final_acceptance_rate": 0.4,
+      "accepted_hard_rule_pass_rate": 1.0,
+      "accepted_review_pass_rate": 1.0,
+      "repaired_share_of_failures": 0.333333,
+      "initial_failure_codes": {
+        "GEOM_INTERSECTION": 17,
+        "FLOWER_OPENS_IMMATURE": 1,
+        "FLOWERS_TOO_SMALL": 1,
+        "HABIT_SPINDLY": 1,
+        "LEAVES_TOO_SMALL": 1
+      },
+      "repair_causes": {
+        "params": 65,
+        "grammar": 6
+      },
+      "repairs_per_sample": {
+        "0": 2,
+        "1": 3,
+        "2": 1,
+        "3": 2,
+        "5": 12
+      },
+      "reject_reasons": {
+        "repair_budget_exhausted": 12
+      },
+      "cpu_seconds_per_sample": 238.2987,
+      "api": {
+        "samples": 20,
+        "totals": {
+          "calls": 98,
+          "failures": 0,
+          "prompt_tokens": 618847,
+          "cached_tokens": 409600,
+          "completion_tokens": 41712,
+          "reasoning_tokens": 25869,
+          "seconds": 4651.28
+        },
+        "per_sample": {
+          "calls": 4.9,
+          "failures": 0.0,
+          "prompt_tokens": 30942.35,
+          "cached_tokens": 20480.0,
+          "completion_tokens": 2085.6,
+          "reasoning_tokens": 1293.45,
+          "seconds": 232.56
+        }
+      },
+      "planners": {
+        "llm:gpt-6.1-terra": 71
+      }
+    }
+  ],
+  "dataset": {
+    "n_samples": 94
+  },
+  "archive": "assets/data/module3-api-results.json"
+}
